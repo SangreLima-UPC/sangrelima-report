@@ -772,7 +772,7 @@ URL del repositorio en GitHub: [<u>https://github.com/fatima-campos/sangrelima-a
 
 | \# | Heurística | Como se observó en SangreLima |
 |----|----|----|
-| H1 | Visibilidad del estado del sistema | ¿Entendió el estado de la solicitud (Pendiente, Validada, Activa, Cubierta) y el progreso de confirmaciones? |
+| H1 | Visibilidad del estado del sistema | ¿Entendió el estado de la solicitud (Pendiente, Validada, Activa, Cubierta) y el progreso de confirmaciones?     
 | H2 | Coincidencia con el mundo real | ¿Entendió las etiquetas ("Donantes compatibles", "Puedo donar") sin jerga técnica? |
 | H3 | Control y libertad del usuario | ¿Pudo volver atrás, editar antes de enviar (US07) o declinar (US31)? |
 | H4 | Consistencia y estándares | ¿Los patrones coinciden con iOS y Android? ¿Los botones primarios se comportan igual en todas las pantallas? |
@@ -802,12 +802,49 @@ URL del repositorio en GitHub: [<u>https://github.com/fatima-campos/sangrelima-a
 | IN4 | Lenguaje claro y tono | ¿El tono le pareció respetuoso y no alarmista? |
 | IN5 | Atención a distintas capacidades y contextos | ¿Qué barreras surgieron para usar la app con estrés, prisa o poca experiencia con tecnología? |
 
-Entrevista 1:
+- **Segmento 1: Familiares y solicitantes**
 
-| Heurística | Cumple (Sí / Parcial / No) | Evidencia o comentario del entrevistado | Severidad (0 a 4) | Mejora propuesta |
+Entrevista 1 *(Segmento 1)*:
+
+| Heurística | Cumple (Sí / Parcial / No) | Evidencia o comentario del entrevistado | Severidad (0 a 4) | Mejora propuesta | 
 |----|----|----|----|----|
+| Relacion entre el sistema y el mundo real | Si |Los botones "Necesito sangre" y "Quiero donar" le resultaron directos y sin ambigüedad. El sello "Validada" lo asoció con respaldo institucional  |0|Encabezado y botones "Necesito sangre" y "Quiero donar" directos y sin ambigüedad |
+| Prevención de errores| Si |ni  |0|xd  |
+| Diseño estético y minimalista|Si |Encabezado y botones directos, sin ruido que distrajera del propósito. |0 |no dijo creo |
+|Ayuda y documentación |f |g |s |d |
+| Organización|f |g |s |d |
+| Etiquetado|f |g |s |d |
+| Lenguaje claro y tono|f |g |s |d |
+
+
+-------
+- **Segmento 2: Familiares y solicitantes**
+
+Entrevista 2 *(Segmento 2)*:
+
+| Heurística | Cumple (Sí / Parcial / No) | Evidencia o comentario del entrevistado | Severidad (0 a 4) | Mejora propuesta | 
+|----|----|----|----|----|
+|  Control y libertad del usuario| d | f | d | d |
+|  Diseño estético y minimalista| d | f | d | d |
+|  Prevención de errores| d | f | d | d |
+|  Etiquetado| d | f | d | d |
+|  Navegacion| d | f | d | d |
+|  Lenguaje claro y tono| d | f | d | d |
+|  Atención a distintas capacidades y contextos| d | f | d | d |
+
+-------
+- **Segmento 3: Familiares y solicitantes**
+
+Entrevista 3 *(Segmento 3)*:
+
+| Heurística | Cumple (Sí / Parcial / No) | Evidencia o comentario del entrevistado | Severidad (0 a 4) | Mejora propuesta | 
+|----|----|----|----|----|
+|Control y libertad del usuario  |  |  |  |  |
+|Relacion entre el sistema con el mundo real  |  |  |  |  |
+| Control y libertad del usuario |  |  |  |  |
 |  |  |  |  |  |
 
+-----
 **Avance de Conclusiones, Bibliografía y Anexos**
 
 ## 6.3. Auditoría de Experiencias de Usuario
