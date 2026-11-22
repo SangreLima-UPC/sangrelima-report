@@ -773,14 +773,14 @@ URL del repositorio en GitHub: [<u>https://github.com/fatima-campos/sangrelima-a
 | \# | Heurística | Como se observó en SangreLima |
 |----|----|----|
 | H1 | Visibilidad del estado del sistema | ¿Entendió el estado de la solicitud (Pendiente, Validada, Activa, Cubierta) y el progreso de confirmaciones?     
-| H2 | Coincidencia con el mundo real | ¿Entendió las etiquetas ("Donantes compatibles", "Puedo donar") sin jerga técnica? |
-| H3 | Control y libertad del usuario | ¿Pudo volver atrás, editar antes de enviar (US07) o declinar (US31)? |
+| H2 | Relacion entre el sistema y el mundo real | ¿Entendió las etiquetas ("Donantes compatibles", "Puedo donar") sin jerga técnica? |
+| H3 | Libertad y control por parte del usuario | ¿Pudo volver atrás, editar antes de enviar (US07) o declinar (US31)? |
 | H4 | Consistencia y estándares | ¿Los patrones coinciden con iOS y Android? ¿Los botones primarios se comportan igual en todas las pantallas? |
 | H5 | Prevención de errores | ¿Las confirmaciones, validaciones de campos y alertas evitaron errores (unidades inválidas, solicitudes duplicadas)? |
-| H6 | Reconocimiento antes que recuerdo | ¿Encontró cada opción sin tener que recordarla? |
-| H7 | Flexibilidad y eficiencia | ¿Resultó rápido el flujo core (máximo 2 toques desde Inicio, confirmación con un toque)? |
+| H6 | Reconocer antes que recordar | ¿Encontró cada opción sin tener que recordarla? |
+| H7 | Flexibilidad y eficiencia en el uso| ¿Resultó rápido el flujo core (máximo 2 toques desde Inicio, confirmación con un toque)? |
 | H8 | Diseño estético y minimalista | ¿Cada pantalla mostró solo la información necesaria, con jerarquía clara? |
-| H9 | Ayuda a reconocer y corregir errores | ¿Los mensajes de error explicaron qué pasó y cómo corregirlo? |
+| H9 | Ayuda a los usuarios a reconocer, diagnosticar y recuperarse de los errores| ¿Los mensajes de error explicaron qué pasó y cómo corregirlo? |
 | H10 | Ayuda y documentación | ¿Encontró indicaciones (requisitos, instrucciones para acudir) cuando las necesitó? |
 
 2.  Heurísticas de arquitectura de información
@@ -804,45 +804,47 @@ URL del repositorio en GitHub: [<u>https://github.com/fatima-campos/sangrelima-a
 
 - **Segmento 1: Familiares y solicitantes**
 
-Entrevista 1 *(Segmento 1)*:
+Entrevista 1 :
 
 | Heurística | Cumple (Sí / Parcial / No) | Evidencia o comentario del entrevistado | Severidad (0 a 4) | Mejora propuesta | 
 |----|----|----|----|----|
 | Relacion entre el sistema y el mundo real | Si |Los botones "Necesito sangre" y "Quiero donar" le resultaron directos y sin ambigüedad. El sello "Validada" lo asoció con respaldo institucional  |0|Encabezado y botones "Necesito sangre" y "Quiero donar" directos y sin ambigüedad |
-| Prevención de errores| Si |ni  |0|xd  |
-| Diseño estético y minimalista|Si |Encabezado y botones directos, sin ruido que distrajera del propósito. |0 |no dijo creo |
-|Ayuda y documentación |f |g |s |d |
-| Organización|f |g |s |d |
-| Etiquetado|f |g |s |d |
-| Lenguaje claro y tono|f |g |s |d |
+| Prevención de errores| Si |Revisó el resumen antes de enviar, lo que permite detectar errores antes de confirmar.  |0|  |
+| Diseño estético y minimalista|Si |Encabezado y botones directos, sin ruido que distrajera del propósito. |0 | |
+|Ayuda y documentación |Parcial |La descripción breve del nivel de urgencia funcionó como ayuda contextual, pero tuvo que detenerse a leerla. |2 |Estimación de tiempo de respuesta |
+| Organización|Si |Reconoció el propósito de SangreLima apenas ingresó, gracias al encabezado y los botones principales. Completó tipo de sangre, unidades y centro de salud sin ayuda y revisó el resumen antes de enviar, lo que indica una secuencia ordenada. |0 | |
+| Etiquetado|Si |Encontró la sección sin dudar y no reportó confusión con textos. No hay una validación explícita de las etiquetas.|0||
+| Lenguaje claro y tono|Si |Entendió el producto, el flujo y los requisitos de salud sin dudas. |0 | |
 
 
 -------
 - **Segmento 2: Familiares y solicitantes**
 
-Entrevista 2 *(Segmento 2)*:
+Entrevista 2:
 
 | Heurística | Cumple (Sí / Parcial / No) | Evidencia o comentario del entrevistado | Severidad (0 a 4) | Mejora propuesta | 
 |----|----|----|----|----|
-|  Control y libertad del usuario| d | f | d | d |
-|  Diseño estético y minimalista| d | f | d | d |
-|  Prevención de errores| d | f | d | d |
-|  Etiquetado| d | f | d | d |
-|  Navegacion| d | f | d | d |
-|  Lenguaje claro y tono| d | f | d | d |
-|  Atención a distintas capacidades y contextos| d | f | d | d |
+|  Libertad y control por parte del usuario| Si | Probó el camino alterno de declinar y fue igual de sencillo que confirmar. | 0 |  |
+|  Diseño estético y minimalista| Si | Diseño limpio, información suficiente sin leer todo el contenido. | 0|  |
+|  Prevención de errores| Parcial | Revisó los detalles antes de confirmar y los requisitos de salud previos lo ayudan a prepararse. No se habló de confirmaciones ante errores. | 2 | Agregar detalles para confirmar si se encontro errores |
+|  Etiquetado| Si | Encontró la sección sin dudar y no reportó confusión con textos. No hay una validación explícita de las etiquetas. | 0 | |
+|  Navegacion| Parcial| Navegó rápido el landing y recorrió alerta, detalle, confirmar o declinar. No se menciona volver atrás ni consultar solicitudes previas | 2 | Dejar en claro que se puede regresar a la pantalla anterior |
+|  Lenguaje claro y tono| Si | Entendió el producto, el flujo y los requisitos de salud sin dudas. | 0 |  |
+|  Atención a distintas capacidades y contextos| Parcial | Responde bien al contexto de decisión rápida, pero John es un donante frecuente con experiencia. No representa a donantes nuevos ni a personas con otras capacidades. | 3| Que la interfaz sea mejor manejable para usuarios nuevos |
 
 -------
 - **Segmento 3: Familiares y solicitantes**
 
-Entrevista 3 *(Segmento 3)*:
+Entrevista 3:
 
 | Heurística | Cumple (Sí / Parcial / No) | Evidencia o comentario del entrevistado | Severidad (0 a 4) | Mejora propuesta | 
 |----|----|----|----|----|
-|Control y libertad del usuario  |  |  |  |  |
-|Relacion entre el sistema con el mundo real  |  |  |  |  |
-| Control y libertad del usuario |  |  |  |  |
-|  |  |  |  |  |
+|Libertad y control por parte del usuario  | Si | Pudo rechazar una solicitud con un motivo específico, además de aprobarla. |  0|  |
+|Relacion entre el sistema con el mundo real  | Parcial | Valoró que el rechazo con motivo calce con los protocolos hospitalarios. Pero el campo "confirmar evaluación previa" le resultó ambiguo: no sabía si era hemoglobina o una evaluación general. | 2 | Aclarar el nombre del campo "confirmar evaluación previa" (por ejemplo, indicar si incluye hemoglobina u otros exámenes) |
+| Etiquetado | Parcial | "Confirmar evaluación previa" resultó ambiguo. Pidió aclarar el nombre del campo. | 2 | Dar mayor detalles en la confirmacion |
+|Organización	|Parcial|Tardó más que otros participantes en hallar la sección de beneficios para centros de salud y pidió mayor visibilidad. La jerarquía del landing no prioriza a este segmento.|3|Enfocar las secciones para que sean mas faciles de encontrar|
+| Lenguaje claro y tono | Parcial  | El motivo de rechazo y el flujo hospitalario le resultaron adecuados, pero el nombre del campo de evaluación previa fue ambiguo. | 3 | Nombrar de manera distinta esa seccion en especifico |
+| Atención a distintas capacidades y contextos	 | Parcial | Señala que el personal de salud tiene poco tiempo, lo que apunta a diseñar para ese contexto. Con un solo participante no se evalúan capacidades distintas. |  3| Mejorar la calidad de evaluacion |
 
 -----
 **Avance de Conclusiones, Bibliografía y Anexos**
