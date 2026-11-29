@@ -501,6 +501,66 @@
 
 *(Insertar screenshot — Network Graph o lista de commits con las ramas feature/landing-base, develop y main)*
 
+
+### 5.2.2. Sprint 2
+
+#### 5.2.2.1. Sprint Backlog 2.
+
+> **Sprint Goal:** "Desarrollar un prototipo funcional del módulo de identificación y priorización de donantes de SangreLima, considerando la compatibilidad sanguínea, la cercanía al centro de salud, la fecha de última donación y la disponibilidad del voluntario. Asimismo, permitir que las coincidencias se actualicen cuando cambie la información relevante de una solicitud, facilitando una selección más precisa de posibles donantes."
+>
+> Para este sprint se propone trabajar principalmente con las User Stories de la EP03, denominada **Matching de donantes**. A diferencia del Sprint 1, que se enfocó en la construcción de la página de presentación, este sprint estará orientado a representar la lógica principal que permite relacionar una solicitud de sangre con los perfiles de donantes registrados.
+>
+>El tablero Trello conservará las columnas **To-do**, **In-Process**, **To-Review** y **Done**, de modo que cada Work Item pueda organizarse según su avance, responsable y estimación de tiempo.
+>
+> **URL del tablero Trello:** [https://trello.com/invite/b/6b0b7f8b132871dcf6a9069d/ATTI51e85c6eaaee182b1b437a13c4b4428c03347B00/sangrelima](https://trello.com/invite/b/6b0b7f8b132871dcf6a9069d/ATTI51e85c6eaaee182b1b437a13c4b4428c03347B00/sangrelima)
+
+![Tablero Trello Sprint 1 — tarjetas del Sprint 1](../assets/images/media/sprint2_trello.png)
+
+| **Work-Item Id** | **User Story Id** | **Title** | **Description** | **Estimation (Hours)** | **Assigned To** | **Status** |
+|----|----|----|----|----|----|----|
+| WI-01 | US17 | 	Panel de compatibilidad sanguínea | Diseñar la interfaz que presenta los perfiles de donantes compatibles con el tipo sanguíneo requerido por una solicitud.| 3 | Campos Acosta, Fatima | Done |
+| WI-02 | US17 | 	Filtro de compatibilidad | Implementar la lógica de comparación entre el tipo sanguíneo solicitado y los datos registrados en los perfiles de prueba. | 4 | Calderón Mendoza, Sebastián | Done |
+| WI-03 | US18 | Indicador de proximidad | Diseñar un componente visual que muestre la distancia aproximada entre el centro de salud y los posibles donantes. | 3 | Belón Carita, Jorge | Done |
+| WI-04 | US18 | Organización por cercanía |Implementar la organización de los perfiles considerando la proximidad registrada respecto al establecimiento. | 3 | Farro, Alexis | Done |
+| WI-05 | US19 | Verificación de última donación | Incorporar la fecha de última donación en los datos del perfil y mostrarla durante la evaluación de coincidencias.| 3 | Valle Vargas, Gabriel | | Done |
+| WI-06 | US20 | Estado de Disponibilidad | Crear un componente que permita visualizar y actualizar la disponibilidad del donante. | 4 | Campos Acosta, Fatima | Done |
+| WI-07 | US21 | Exclusión de perfiles no elegibles | Implementar una condición que excluya temporalmente de los resultados a los perfiles identificados como no elegibles. | 3 | VAlle Vargas, Gabriel | Done |
+| WI-08 | US22 | Priorización de coincidencias | Desarrollar la organización de los resultados considerando compatibilidad, cercanía y disponibilidad. | 4 | Belon Carita, Jorge | Done |
+| WI-09 | US22 | Presentación de resultados priorizados | Diseñar las tarjetas de resultados para mostrar los datos principales y el orden de prioridad de los donantes. | 2 | Belón Carita, Jorge | Done |
+| WI-10 | US23 | Actualización de solicitud | Implementar la actualización de los datos relevantes de una solicitud de prueba, como tipo sanguíneo, ubicación o estado. | 4 | Reyes Díaz, Frances | Done |
+| WI-11 | US23| Recalcular coincidencias | Implementar la actualización de los resultados cuando se modifiquen los datos relevantes de una solicitud. | 3 | Reyes Diaz, Frances | Done |
+| WI-12 | US23 | Pruebas de matching | Verificar los filtros, la exclusión de perfiles, la priorización y la actualización de resultados mediante escenarios de prueba. | 4 | Calderón Mendoza, Sebastián | In-Process |
+
+#### 5.2.2.2. User Interface & Execution.
+
+> El Landing Page de SangreLima se encuentra implementado e integrado en la rama develop del repositorio [sangrelima-landing-page](https://github.com/SangreLima-UPC/sangrelima-landing-page). Su publicación en GitHub Pages (WI-12) se encuentra en proceso; una vez completada, estará disponible en https://sangrelima-upc.github.io/sangrelima-landing-page/. Las capturas de esta sección se tomaron ejecutando el Landing Page de forma local en el navegador.
+>
+> A continuación se presentan capturas de las principales secciones implementadas durante el Sprint 2, tomadas desde la vista desktop y la vista móvil.
+
+![Sección Hero: encabezado, CTAs "Necesito sangre" y "Quiero donar", y check-list de beneficios](../assets/images/media/hero_screenshots.png)
+
+![Sección "¿Cómo funciona?": los 3 step-cards con numeración circular en rojo](../assets/images/media/how_it_works_screenshot.png)
+
+![Sección "Solicitudes urgentes cerca de ti": las 3 request-cards de ejemplo con tipos de sangre O+, A+ y B-](../assets/images/media/solicitudes_screenshot.png)
+
+![Vista móvil (375 px): menú hamburguesa abierto y sección Hero](../assets/images/media/hero_mobile_screenshot.png)
+
+![Sección de donación y footer con columnas de navegación y copyright](../assets/images/media/donation_and_footer_screenshot.png)
+
+#### 5.2.2.3. Team Collaboration Insights.
+
+> En esta sección se presenta la evidencia de colaboración del equipo durante el Sprint 2, extraída de los insights del repositorio **sangrelima-upc/sangrelima-landing-page** en GitHub. Los datos reflejan las contribuciones al branch `develop` y al branch `main` durante el periodo del sprint.
+
+*(Insertar screenshot — pestaña Insights › Contributors del repositorio GitHub, mostrando commits por integrante durante el Sprint 1)*
+
+*(Insertar screenshot — Network Graph o lista de commits con las ramas feature/landing-base, develop y main)*
+
+
+
+
+
+
+
 ## 5.3. Video About-the-Product.
 
 #
